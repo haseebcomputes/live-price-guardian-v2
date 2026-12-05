@@ -1,0 +1,74 @@
+[
+    {
+        "asset": "bitcoin",
+        "live_price_usd": 43164,
+        "target_price_usd": 55000,
+        "difference_usd": -11836,
+        "status": "BUY ALERT!",
+        "timestamp": "2026-12-05 14:14:58"
+    },
+    {
+        "asset": "ethereum",
+        "live_price_usd": 1317.27,
+        "target_price_usd": 1500,
+        "difference_usd": -182.73,
+        "status": "BUY ALERT!",
+        "timestamp": "2026-12-05 14:14:59"
+    },
+    {
+        "asset": "solana",
+        "live_price_usd": 55.94,
+        "target_price_usd": 65,
+        "difference_usd": -9.06,
+        "status": "BUY ALERT!",
+        "timestamp": "2026-12-05 14:15:00"
+    },
+    {
+        "asset": "bitcoin",
+        "live_price_usd": 43045,
+        "target_price_usd": 55000,
+        "difference_usd": -11955,
+        "status": "BUY ALERT!",
+        "timestamp": "2026-12-05 14:16:01"
+    },
+    {
+        "asset": "ethereum",
+        "live_price_usd": 1317.43,
+        "target_price_usd": 1500,
+        "difference_usd": -182.57,
+        "status": "BUY ALERT!",
+        "timestamp": "2026-12-05 14:16:02"
+    },
+    {
+        "asset": "solana",
+        "live_price_usd": 55.95,
+        "target_price_usd": 65,
+        "difference_usd": -9.05,
+        "status": "BUY ALERT!",
+        "timestamp": "2026-12-05 14:16:09"
+    },
+    {
+        "asset": "bitcoin",
+        "live_price_usd": 43149,
+        "target_price_usd": 55000,
+        "difference_usd": -11851,
+        "status": "BUY ALERT!",
+        "timestamp": "2026-12-05 14:17:10"
+    },
+    {
+        "asset": "ethereum",
+        "live_price_usd": 1317.44,
+        "target_price_usd": 1500,
+        "difference_usd": -182.56,
+        "status": "BUY ALERT!",
+        "timestamp": "2026-12-05 14:17:11"
+    },
+    {
+        "asset": "solana",
+        "live_price_usd": 55.97,
+        "target_price_usd": 65,
+        "difference_usd": -9.03,
+        "status": "BUY ALERT!",
+        "timestamp": "2026-12-05 14:17:12"
+    }
+]

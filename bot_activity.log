@@ -1,0 +1,17 @@
+2026-12-05 14:14:56,707 | INFO | === Live Price Guardian Bot v2.0 Started ===
+2026-12-05 14:14:56,707 | INFO | --- Monitoring Cycle 1 of 3 ---
+2026-12-05 14:14:58,448 | INFO | [BUY ALERT!] BITCOIN | Live: $43164 | Target: $55000 | Diff: $-11836
+2026-12-05 14:14:59,823 | INFO | [BUY ALERT!] ETHEREUM | Live: $1317.27 | Target: $1500 | Diff: $-182.73
+2026-12-05 14:15:00,902 | INFO | [BUY ALERT!] SOLANA | Live: $55.94 | Target: $65 | Diff: $-9.06
+2026-12-05 14:15:00,905 | INFO | History updated in price_history.json. Total records: 3
+2026-12-05 14:16:00,907 | INFO | --- Monitoring Cycle 2 of 3 ---
+2026-12-05 14:16:01,979 | INFO | [BUY ALERT!] BITCOIN | Live: $43045 | Target: $55000 | Diff: $-11955
+2026-12-05 14:16:02,748 | INFO | [BUY ALERT!] ETHEREUM | Live: $1317.43 | Target: $1500 | Diff: $-182.57
+2026-12-05 14:16:09,115 | INFO | [BUY ALERT!] SOLANA | Live: $55.95 | Target: $65 | Diff: $-9.05
+2026-12-05 14:16:09,120 | INFO | History updated in price_history.json. Total records: 6
+2026-12-05 14:17:09,121 | INFO | --- Monitoring Cycle 3 of 3 ---
+2026-12-05 14:17:10,168 | INFO | [BUY ALERT!] BITCOIN | Live: $43149 | Target: $55000 | Diff: $-11851
+2026-12-05 14:17:11,053 | INFO | [BUY ALERT!] ETHEREUM | Live: $1317.44 | Target: $1500 | Diff: $-182.56
+2026-12-05 14:17:12,540 | INFO | [BUY ALERT!] SOLANA | Live: $55.97 | Target: $65 | Diff: $-9.03
+2026-12-05 14:17:12,548 | INFO | History updated in price_history.json. Total records: 9
+2026-12-05 14:17:12,550 | INFO | === Monitoring Session Completed ===
